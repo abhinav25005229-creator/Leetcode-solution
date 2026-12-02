@@ -640,4 +640,8 @@
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1122-relative-sort-array) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
