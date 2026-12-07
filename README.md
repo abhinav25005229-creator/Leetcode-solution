@@ -245,6 +245,7 @@
 | [0073-set-matrix-zeroes](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0078-subsets) |
+| [0085-maximal-rectangle](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0136-single-number) |
@@ -452,6 +453,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0032-longest-valid-parentheses) |
+| [0085-maximal-rectangle](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0682-baseball-game](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0739-daily-temperatures) |
@@ -467,6 +469,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -497,6 +500,7 @@
 | [0048-rotate-image](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0994-rotting-oranges) |
@@ -506,6 +510,7 @@
 | [0032-longest-valid-parentheses](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0213-house-robber-ii) |
