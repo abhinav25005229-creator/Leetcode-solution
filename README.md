@@ -231,6 +231,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0287-find-the-duplicate-number) |
+| [0342-power-of-four](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0342-power-of-four) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3950-exactly-one-consecutive-set-bits-pair](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3950-exactly-one-consecutive-set-bits-pair) |
 | [4030-check-ascii-palindromic](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/4030-check-ascii-palindromic) |
@@ -343,6 +344,7 @@
 | [0096-unique-binary-search-trees](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0258-add-digits) |
+| [0342-power-of-four](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
@@ -579,6 +581,7 @@
 | [0050-powx-n](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0206-reverse-linked-list) |
+| [0342-power-of-four](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3483-unique-3-digit-even-numbers) |
 ## Pigeonhole Principle
 |  |
