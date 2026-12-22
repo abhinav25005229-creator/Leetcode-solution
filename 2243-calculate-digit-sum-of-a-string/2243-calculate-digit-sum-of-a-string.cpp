@@ -1,25 +1,19 @@
 class Solution {
 public:
-string solve(string &s,int k){
-    int n=s.length();
-     
-        string str="";
-        for(int i=0; i<n; i+=k){
-            int sum=0;
-            for(int j=i; j<min(i+k,n); j++){
-                sum+=s[j]-'0';
-            }
-           str+=to_string(sum);
-        }
-        return str;
-}
     string digitSum(string s, int k) {
-       
-        while(s.length()>k){
-             s =solve(s,k);
+        while(s.size()>k){
+            string ans="";
+            int sum=0;
 
+            for(int i=0; i<s.size();i++){
+                sum+=s[i]-'0';
+                if((i+1)%k==0 || i==s.size()-1){
+                    ans+=to_string(sum);
+                    sum=0;
+                }
+            }
+            s=ans;
         }
         return s;
-       
     }
 };
