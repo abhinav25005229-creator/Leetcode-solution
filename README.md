@@ -37,6 +37,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3941-password-strength) |
 ## String
 |  |
@@ -318,6 +319,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3903-smallest-stable-index-i) |
@@ -453,6 +455,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3886-sum-of-sortable-integers) |
 ## Counting
 |  |
@@ -582,6 +585,7 @@
 | [0844-backspace-string-compare](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
