@@ -425,6 +425,7 @@
 | [0125-valid-palindrome](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0287-find-the-duplicate-number) |
+| [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0392-is-subsequence) |
@@ -441,6 +442,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0242-valid-anagram) |
+| [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
@@ -651,6 +653,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0239-sliding-window-maximum) |
+| [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 ## Monotonic Queue
 |  |
@@ -684,4 +687,12 @@
 | [0595-big-countries](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0595-big-countries) |
 | [1517-find-users-with-valid-e-mails](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1517-find-users-with-valid-e-mails) |
 | [1757-recyclable-and-low-fat-products](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1757-recyclable-and-low-fat-products) |
+## Design
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
