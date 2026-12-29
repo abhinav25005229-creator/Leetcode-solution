@@ -23,6 +23,7 @@
 | [0567-permutation-in-string](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0567-permutation-in-string) |
 | [0575-distribute-candies](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0575-distribute-candies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0904-fruit-into-baskets) |
 | [0970-powerful-integers](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0970-powerful-integers) |
 | [1122-relative-sort-array](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1122-relative-sort-array) |
@@ -58,6 +59,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0657-robot-return-to-origin) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 | [0844-backspace-string-compare](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0856-score-of-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -282,6 +284,7 @@
 | [0575-distribute-candies](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0682-baseball-game) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0739-daily-temperatures) |
@@ -451,6 +454,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 | [1122-relative-sort-array](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1122-relative-sort-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -467,6 +471,7 @@
 | ------- |
 | [0383-ransom-note](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -658,6 +663,7 @@
 | [0239-sliding-window-maximum](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Monotonic Queue
 |  |
@@ -671,6 +677,7 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 ## Counting Sort
 |  |
 | ------- |
@@ -701,4 +708,8 @@
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
