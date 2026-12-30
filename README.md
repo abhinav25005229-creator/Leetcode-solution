@@ -250,6 +250,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0035-search-insert-position) |
+| [0045-jump-game-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0073-set-matrix-zeroes) |
@@ -509,6 +510,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0455-assign-cookies) |
@@ -544,6 +546,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0032-longest-valid-parentheses) |
+| [0045-jump-game-ii](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/abhinav25005229-creator/Leetcode-solution/tree/master/0085-maximal-rectangle) |
